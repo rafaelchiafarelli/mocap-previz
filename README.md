@@ -6,13 +6,12 @@ Part of the workhorse (pre-production → production) of
 AI-generated images: AI may only write the text (specs) that the 3D scene is
 built from, and every output stays editable.
 
-**Status (2026-12-20):** the second line of Mocap Studio, after the
-writer. The first test that gave results is `yara/` (2026-12-20, merged
-into `dev` as a milestone): a Blender scene built by script, rendered and
-inked by a script, and a draft comic page; its open points are in
-`yara/README.md`. It is film material with renders in git, against the
-rules below: to be moved to its film root when the storyboard work is
-planned. Earlier findings, two spikes and the proposed architecture are in
+**Status (2026-12-20):** storyboard generation moved out of this
+repository on 2026-12-20 (Rafael): to `mocap-studio/mocap-storyboard/`, its
+own folder for now. The first test made here (`yara/`, in git history:
+`git log -- yara`) went with it: its scripts to that folder, its scene and
+renders to the film root. mocap-previz stays, without storyboard
+generation. Earlier findings, two spikes and the proposed architecture are in
 [`docs/exploration/script-to-previz/`](docs/exploration/script-to-previz/README.md);
 the [`validation`](initiatives/validation/validation.md) initiative is
 planned and not started.
